@@ -84,3 +84,5 @@ Below is a sequence diagram illustrating the handshake process:
 For more detailed information about TLS 1.3, refer to [RFC 8446](https://tools.ietf.org/html/rfc8446).
 
 Presentation slide for this code: [Learning-TLS1.3-with-Go.pdf](./Learning-TLS1.3-with-Go.pdf)
+
+Article (Japanese): [GoによるTLS1.3サーバーの実装](https://zenn.dev/shu_yusa/articles/293d1f9266b85d)
